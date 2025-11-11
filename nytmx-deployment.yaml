@@ -1,0 +1,21 @@
+### Diversion: apps/v1
+- kind: Deployment
+- etadata:
+  - name: nytmx-deployment
+  - labels:
+    - app: nytmx
+- pect:
+  - replicas: 2
+  - selector:
+    - matchLabels:
+    - app: nytmx
+- template:
+  - metadata:
+    - labels:
+    - app: nytmx
+- spec:
+  - containers:
+    - name: nytmx
+    - image: nytmx:latest
+    - ports:
+    - containerPort: 80

@@ -1,0 +1,14 @@
+This file is generated from information to it will not persist across an instance network configuration capabilities, unit /etc/cloud/cloud.cfg.d/99-disable-network: {config: disabled}
+network:
+    ethernets:
+    enpos3:
+    chcp4: no
+    addresses:
+    - 10.0.2.11/24
+    routes:
+    - to: default
+    via: 10.0.2.1
+    nameservers:
+    addresses:
+    - 10.0.2.10
+version: 2

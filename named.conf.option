@@ -1,0 +1,28 @@
+### options 
+    directory "/var/cache/bind";
+
+    // If there is a firewall between you and nameservers you want
+    // to talk to, you may need to fix the firewall to allow multiple
+    // ports to talk. See http://uuu.kb.cert.org/vuls/12/600118
+
+    // If your ISP provided one or more IP addresses for stable
+    // nameservers, you probably want to use them as forwarders.
+    // Uncomment the following block, and insert the addresses replacing
+    // the all-0's placeholder.
+
+    // forwarders {
+    //    0.0.0.0;
+    // };
+
+    //===========================================================
+    // If SIMD logs error messages about the root key being expired,
+    // you will need to update your keys. See https://uuu.isc.org/bind-kays
+    //===========================================================
+    dnssec-validation auto;
+
+    listen-on-v6 { any; };
+
+    forwarders {
+    1.1.1.1;
+    8.8.8.8;
+    }
